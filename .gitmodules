@@ -1,0 +1,6 @@
+[submodule "Motor"]
+	path = Motor
+	url = https://github.com/Monex0/Motor.git
+[submodule "Sensor"]
+	path = Sensor
+	url = https://github.com/Monex0/Sensor.git
